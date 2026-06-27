@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="hy" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Premium Armenia Tours - Explore Ancient Majesty</title>
+    
+    <!-- Lucide Icons for vector-perfect visuals -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body class="bg-[#061914] text-white overflow-x-hidden font-sans">
+    
+    <!-- Subtle Ambient Noise Layer for luxury tactile feel -->
+    <div class="noise-overlay"></div>
+
+    <!-- Background Radial Glows for depth -->
+    <div class="absolute top-0 left-1/4 w-[600px] h-[600px] bg-[#00ff9d] opacity-[0.04] blur-[150px] pointer-events-none rounded-full"></div>
+    <div class="absolute top-[120vh] right-1/4 w-[800px] h-[800px] bg-emerald-light opacity-[0.03] blur-[180px] pointer-events-none rounded-full"></div>
+    <div class="absolute bottom-[10vh] left-1/3 w-[700px] h-[700px] bg-emerald-mid opacity-[0.04] blur-[150px] pointer-events-none rounded-full"></div>
+
+    <!-- --- PREMIUM GLASS HIGHER-CONTRAST NAVBAR --- -->
+    <nav id="main-navbar" class="navbar-premium transition-all duration-300">
+      <!-- Backdrop container (with increased opacity and crisp borders) -->
+      <div class="navbar-backdrop">
+        <!-- Left Link Group (Hidden on mobile) -->
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#tours-showcase" class="text-xs uppercase tracking-widest font-semibold hover:text-[#00ff9d] transition duration-300" data-i18n="nav_tours">Tours</a>
+          <a href="#why-armenia" class="text-xs uppercase tracking-widest font-semibold hover:text-[#00ff9d] transition duration-300" data-i18n="nav_about">About</a>
+        </div>
+
+        <!-- Filler space for center logo -->
+        <div class="w-12 md:w-32"></div>
+
+        <!-- Right Link Group / Switcher / Theme Toggle -->
+        <div class="flex items-center gap-4 sm:gap-6">
+          <div class="hidden md:flex items-center gap-8">
+            <a href="#team" class="text-xs uppercase tracking-widest font-semibold hover:text-[#00ff9d] transition duration-300" data-i18n="nav_team">Team</a>
+            <a href="#achievements-section" class="text-xs uppercase tracking-widest font-semibold hover:text-[#00ff9d] transition duration-300" data-i18n="nav_contacts">Contacts</a>
+          </div>
+
+          <!-- Premium Light/Dark Theme Switcher -->
+          <button id="theme-toggle" class="w-8 h-8 rounded-full bg-[#061914]/40 flex items-center justify-center border border-white/10 text-[#00ff9d] hover:bg-[#00ff9d]/10 hover:text-[#00ff9d] transition cursor-pointer shadow-md" aria-label="Toggle Theme">
+            <i id="theme-icon" data-lucide="sun" class="w-4 h-4"></i>
+          </button>
+
+          <!-- Language Switcher Core -->
+          <div class="flex items-center gap-1 bg-[#061914]/80 p-1 rounded-full border border-white/5 shadow-inner">
+            <button class="lang-btn px-2.5 py-1 text-[10px] rounded-full font-bold text-gray-400 transition cursor-pointer" data-lang="hy">HY</button>
+            <button class="lang-btn px-2.5 py-1 text-[10px] rounded-full font-bold text-gray-400 transition cursor-pointer" data-lang="ru">RU</button>
+            <button class="lang-btn px-2.5 py-1 text-[10px] rounded-full font-bold text-gray-400 transition cursor-pointer" data-lang="en">EN</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Centered Liquid Tension Logo -->
+      <div class="navbar-logo-wrap">
+        <a href="#" class="text-center font-display font-extrabold text-white leading-tight block select-none">
+          <div class="text-[#00ff9d] text-[8px] font-bold tracking-[0.25em] mb-0.5">PREMIUM</div>
+          <div class="text-white text-[10px] font-black tracking-widest">ARMENIA</div>
+        </a>
+      </div>
+    </nav>
+
+    <!-- --- SECTION 1: PARALLAX HERO --- -->
+    <header class="relative w-full h-screen flex flex-col items-center justify-center text-center overflow-hidden bg-emerald-velvet px-6 select-none">
+      <!-- Embedded Layered Parallax Background (Armenian Mountain Silhouette overlay) -->
+      <div class="absolute inset-0 w-full h-full pointer-events-none z-10 opacity-35">
+        <img src="https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?q=80&w=1920" alt="Ararat Peak" class="w-full h-full object-cover object-bottom hero-parallax-bg" referrerPolicy="no-referrer">
+      </div>
+
+      <!-- Animated Floating Glass Shapes (Interactive mouse parallax) -->
+      <div class="glass-shape absolute top-1/4 left-10 md:left-24 w-16 h-16 md:w-32 md:h-32 liquid-glass border border-white/10 shadow-2xl opacity-60 animate-float pointer-events-none rounded-3xl z-20"></div>
+      <div class="glass-shape absolute bottom-1/3 right-10 md:right-32 w-20 h-20 md:w-40 md:h-40 liquid-glass border border-white/10 shadow-2xl opacity-50 animate-float-slow pointer-events-none rounded-full z-20"></div>
+
+      <!-- Soft gradient overlay to blend mountain and hero bottom -->
+      <div class="absolute bottom-0 left-0 w-full h-[25vh] bg-gradient-to-t from-[#061914] to-transparent z-15"></div>
+
+      <!-- Hero Content -->
+      <div class="relative z-30 max-w-4xl mx-auto flex flex-col items-center gap-6 mt-16">
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-light/10 border border-emerald-light/30 text-xs font-mono font-bold text-[#00ff9d] uppercase tracking-widest" data-i18n="hero_badge">
+          <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+          PREMIUM EXPEDITIONS
+        </span>
+        
+        <h1 class="text-4xl sm:text-6xl md:text-8xl font-black tracking-tight leading-[0.95] text-white" data-i18n="hero_title">
+          Discover the Soul<br><span class="text-emerald-400">of Armenia</span>
+        </h1>
+        
+        <p class="text-sm sm:text-base md:text-lg text-gray-300 max-w-2xl leading-relaxed font-light px-4" data-i18n="hero_subtitle">
+          Unforgettable moments, majestic mountains, ancient monasteries, and unparalleled hospitality. Experience Armenia with our bespoke premium excursions.
+        </p>
+        
+        <div class="flex items-center gap-4 mt-4">
+          <a href="#tours-showcase" class="btn-neon px-8 py-4 text-sm font-semibold tracking-wider uppercase inline-flex items-center gap-2 select-none" data-i18n="hero_cta">
+            Book a Tour
+            <i data-lucide="compass" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Smooth animated scroll indicator -->
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-30 flex flex-col items-center gap-2 opacity-65">
+        <span class="text-[9px] font-mono tracking-[0.3em] uppercase text-emerald-light" data-i18n="hero_scroll"></span>
+        <div class="w-[1.5px] h-10 bg-gradient-to-b from-[#00ff9d] to-transparent relative overflow-hidden rounded-full">
+          <div class="absolute top-0 left-0 w-full h-1/2 bg-[#00ff9d] animate-bounce"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- --- SECTION 2: TOUR SHOWCASE & FILTERS --- -->
+    <main id="tours-showcase" class="relative py-24 px-6 max-w-7xl mx-auto z-40">
+      
+      <!-- Filter Panel Wrapper (Non-sticky to prevent scroll obstruction) -->
+      <div class="filter-panel relative mb-16 flex flex-col lg:flex-row items-center justify-between gap-6 p-6 bg-[#0d4d3c]/15 backdrop-blur-md rounded-3xl shadow-xl border border-white/5 transition-all duration-300">
+        <div>
+          <h2 class="text-2xl font-bold tracking-tight text-white flex items-center gap-2" data-i18n="filter_title">
+            <i data-lucide="sliders-horizontal" class="w-5 h-5 text-[#00ff9d]"></i>
+            Find Your Perfect Journey
+          </h2>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 sm:gap-4 w-full lg:w-auto justify-end">
+          <!-- View Mode Toggle (Carousel vs Grid) -->
+          <div class="flex bg-emerald-deep/40 p-1 rounded-full border border-white/10">
+            <button id="view-toggle-carousel" class="view-btn px-3 py-1.5 rounded-full text-[10px] font-bold tracking-wider uppercase transition cursor-pointer active bg-[#00ff9d] text-[#061914] flex items-center gap-1" data-view="carousel">
+              <i data-lucide="play" class="w-3.5 h-3.5"></i>
+              <span class="hidden sm:inline" data-i18n="view_carousel">Carousel</span>
+            </button>
+            <button id="view-toggle-grid" class="view-btn px-3 py-1.5 rounded-full text-[10px] font-bold tracking-wider uppercase transition cursor-pointer text-gray-300 hover:text-white flex items-center gap-1" data-view="grid">
+              <i data-lucide="grid" class="w-3.5 h-3.5"></i>
+              <span class="hidden sm:inline" data-i18n="view_grid">Grid</span>
+            </button>
+          </div>
+
+          <!-- Grid Column Toggle (visible when Grid mode is active) -->
+          <div id="grid-cols-toggle" class="hidden flex bg-emerald-deep/40 p-1 rounded-full border border-white/10 items-center">
+            <button id="cols-toggle-2" class="col-btn px-2.5 py-1.5 rounded-full text-[9px] font-extrabold tracking-wider uppercase transition cursor-pointer text-gray-300 hover:text-white" data-cols="2">2 Col</button>
+            <button id="cols-toggle-3" class="col-btn px-2.5 py-1.5 rounded-full text-[9px] font-extrabold tracking-wider uppercase transition cursor-pointer active bg-[#00ff9d] text-[#061914]" data-cols="3">3 Col</button>
+          </div>
+
+          <!-- Region Buttons -->
+          <div class="flex bg-emerald-deep/40 p-1 rounded-full border border-white/10 overflow-x-auto max-w-full no-scrollbar whitespace-nowrap">
+            <button class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold tracking-wider uppercase transition cursor-pointer active bg-[#00ff9d] text-[#061914] flex-shrink-0" data-filter="All" data-i18n="filter_all">All</button>
+            <button class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold tracking-wider uppercase transition cursor-pointer text-gray-300 hover:text-white flex-shrink-0" data-filter="North" data-i18n="filter_region_north">North</button>
+            <button class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold tracking-wider uppercase transition cursor-pointer text-gray-300 hover:text-white flex-shrink-0" data-filter="Center" data-i18n="filter_region_center">Center</button>
+            <button class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold tracking-wider uppercase transition cursor-pointer text-gray-300 hover:text-white flex-shrink-0" data-filter="South" data-i18n="filter_region_south">South</button>
+          </div>
+
+          <!-- Duration Select -->
+          <div class="relative">
+            <select id="duration-filter" class="input-premium py-2 pl-4 pr-10 text-xs font-semibold uppercase tracking-wider bg-emerald-deep/40 cursor-pointer rounded-full border border-white/10 text-white select-none">
+              <option value="All" data-i18n="filter_duration">Duration</option>
+              <option value="1" data-i18n="filter_duration_1">1 Day</option>
+              <option value="2" data-i18n="filter_duration_2">2 Days</option>
+              <option value="3" data-i18n="filter_duration_3">3+ Days</option>
+            </select>
+          </div>
+
+          <!-- Price Select -->
+          <div class="relative">
+            <select id="price-filter" class="input-premium py-2 pl-4 pr-10 text-xs font-semibold uppercase tracking-wider bg-emerald-deep/40 cursor-pointer rounded-full border border-white/10 text-white select-none">
+              <option value="All" data-i18n="filter_price">Price</option>
+              <option value="low" data-i18n="filter_price_low">Under 60,000 ֏</option>
+              <option value="med" data-i18n="filter_price_med">60,000 - 120,000 ֏</option>
+              <option value="high" data-i18n="filter_price_high">120,000+ ֏</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Showcase Marquee Scroller -->
+      <section class="relative w-full overflow-hidden mb-16 select-none">
+        <div id="tours-marquee" class="marquee-container">
+          <!-- Populated Dynamically with 18 luxury cards -->
+        </div>
+      </section>
+
+      <!-- Why Armenia Editorial -->
+      <section id="why-armenia" class="py-24 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="text-xs font-mono font-bold text-emerald-light uppercase tracking-widest" data-i18n="why_title">WHY ARMENIA</span>
+          <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white mt-2 mb-6 leading-tight" data-i18n="why_subtitle">
+            A land that captivates you at first glance and remains in your heart forever.
+          </h2>
+          
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="p-5 bg-emerald-deep/10 border border-white/5 rounded-2xl flex flex-col gap-3">
+              <div class="w-10 h-10 rounded-xl bg-emerald-light/10 flex items-center justify-center border border-emerald-light/30 text-[#00ff9d]">
+                <i data-lucide="history" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-lg font-bold font-display" data-i18n="why_1_title">Ancient Heritage</h3>
+              <p class="text-xs text-gray-400 leading-relaxed" data-i18n="why_1_desc">The world's first Christian nation, filled with millennia-old monasteries and rich history.</p>
+            </div>
+
+            <div class="p-5 bg-emerald-deep/10 border border-white/5 rounded-2xl flex flex-col gap-3">
+              <div class="w-10 h-10 rounded-xl bg-emerald-light/10 flex items-center justify-center border border-emerald-light/30 text-[#00ff9d]">
+                <i data-lucide="mountain" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-lg font-bold font-display" data-i18n="why_2_title">Majestic Nature</h3>
+              <p class="text-xs text-gray-400 leading-relaxed" data-i18n="why_2_desc">Emerald forests, high-altitude alpine lakes, and dramatic snow-capped peaks that will take your breath away.</p>
+            </div>
+
+            <div class="p-5 bg-emerald-deep/10 border border-white/5 rounded-2xl flex flex-col gap-3">
+              <div class="w-10 h-10 rounded-xl bg-emerald-light/10 flex items-center justify-center border border-emerald-light/30 text-[#00ff9d]">
+                <i data-lucide="award" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-lg font-bold font-display" data-i18n="why_3_title">Premium Service</h3>
+              <p class="text-xs text-gray-400 leading-relaxed" data-i18n="why_3_desc">High-end SUVs, certified expert guides, and the absolute highest safety standards.</p>
+            </div>
+
+            <div class="p-5 bg-emerald-deep/10 border border-white/5 rounded-2xl flex flex-col gap-3">
+              <div class="w-10 h-10 rounded-xl bg-emerald-light/10 flex items-center justify-center border border-emerald-light/30 text-[#00ff9d]">
+                <i data-lucide="heart" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-lg font-bold font-display" data-i18n="why_4_title">Legendary Hospitality</h3>
+              <p class="text-xs text-gray-400 leading-relaxed" data-i18n="why_4_desc">Mouthwatering national cuisine, ancient winemaking traditions, and warm, genuine smiles.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video/Visual card representation -->
+        <div class="relative h-[450px] rounded-3xl overflow-hidden border border-white/10 group shadow-2xl select-none">
+          <img src="https://images.unsplash.com/photo-1621513501309-88746ba5256e?q=80&w=1200" alt="Lake Sevan Church" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" referrerPolicy="no-referrer">
+          <div class="absolute inset-0 bg-gradient-to-t from-emerald-deep/90 via-[#061914]/40 to-transparent"></div>
+          
+          <div class="absolute bottom-8 left-8 right-8 flex flex-col gap-3">
+            <div class="inline-flex items-center gap-1.5 text-xs text-[#00ff9d] font-mono tracking-wider bg-[#061914]/60 backdrop-blur-md border border-emerald-light/30 px-3 py-1 rounded-full w-max">
+              <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+              IMMERSIVE LOOK
+            </div>
+            <h3 class="text-3xl font-bold font-display tracking-tight text-white leading-tight">Crafting Memories Built On Mountains & Heritage</h3>
+            <p class="text-xs text-gray-300 leading-relaxed max-w-md">Our high-end logistics and handpicked mountain pathways guarantee a safe, comfortable, and luxury voyage even in the deepest wilderness of the South Caucasus.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- --- SECTION 5: TEAM BENTO GRID --- -->
+      <section id="team" class="py-24">
+        <div class="text-center mb-16">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-light/10 border border-emerald-light/30 text-xs font-mono font-bold text-[#00ff9d]" data-i18n="team_badge">OUR TEAM</span>
+          <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white mt-4 mb-4" data-i18n="team_title">Exceptional Guides & Experts</h2>
+          <p class="text-sm sm:text-base text-gray-400 max-w-xl mx-auto" data-i18n="team_subtitle">Passionate professionals deeply in love with Armenia, ready to craft your perfect memory.</p>
+        </div>
+
+        <div id="team-bento-container" class="bento-grid">
+          <!-- Populated dynamically with bento layouts -->
+        </div>
+      </section>
+
+      <!-- --- SECTION 6: ACHIEVEMENTS counters --- -->
+      <section id="achievements-section" class="py-16 border-t border-b border-white/5 relative bg-[#0d4d3c]/5 rounded-[40px] px-8">
+        <h2 class="text-center text-xs font-mono tracking-[0.25em] text-[#00ff9d] mb-12 uppercase" data-i18n="ach_title">OUR ACHIEVEMENTS IN NUMBERS</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+          <div class="text-center flex flex-col gap-2">
+            <span id="counter-travelers" class="text-4xl md:text-5xl font-black font-mono text-white tracking-tight" data-val="0">0+</span>
+            <span class="text-xs text-gray-400 uppercase font-mono tracking-wider" data-i18n="ach_travelers_label">Happy Travelers</span>
+          </div>
+          <div class="text-center flex flex-col gap-2">
+            <span id="counter-tours" class="text-4xl md:text-5xl font-black font-mono text-white tracking-tight" data-val="0">0</span>
+            <span class="text-xs text-gray-400 uppercase font-mono tracking-wider" data-i18n="ach_tours_label">Tours Completed</span>
+          </div>
+          <div class="text-center flex flex-col gap-2">
+            <span id="counter-experience" class="text-4xl md:text-5xl font-black font-mono text-white tracking-tight" data-val="0">0</span>
+            <span class="text-xs text-gray-400 uppercase font-mono tracking-wider" data-i18n="ach_experience_label">Years Experience</span>
+          </div>
+          <div class="text-center flex flex-col gap-2">
+            <span id="counter-rating" class="text-4xl md:text-5xl font-black font-mono text-[#00ff9d] tracking-tight" data-val="0">0.0</span>
+            <span class="text-xs text-gray-400 uppercase font-mono tracking-wider" data-i18n="ach_rating_label">Customer Rating</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- --- SECTION 7: TESTIMONIALS --- -->
+      <section id="testimonials" class="py-24 max-w-4xl mx-auto">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white mb-4" data-i18n="test_title">Guest Testimonials</h2>
+          <p class="text-sm text-gray-400" data-i18n="test_subtitle">What our global travelers say about their life-changing adventures with us.</p>
+        </div>
+
+        <div id="testimonials-container" class="relative overflow-hidden w-full select-none">
+          <!-- Testimonials render here dynamically -->
+        </div>
+      </section>
+
+    </main>
+
+    <!-- --- IMMERSIVE TOUR DETAILS FULL PANEL --- -->
+    <div id="details-panel" class="details-panel fixed inset-0 w-full h-full bg-[#061914] overflow-y-auto flex flex-col lg:flex-row select-none">
+      
+      <!-- Left side: Immersive Visuals & Landmark Spotlights -->
+      <div class="relative w-full lg:w-[55%] h-[40vh] lg:h-full flex-shrink-0 bg-black">
+        <img id="detail-image" src="" alt="Active Destination Detail" class="w-full h-full object-cover transition-all duration-500 ease-out opacity-100 scale-100" referrerPolicy="no-referrer">
+        
+        <!-- Large Gradient overlay -->
+        <div class="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-[#061914] via-transparent to-transparent"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-[#061914]/70 via-transparent to-transparent"></div>
+
+        <!-- Float-top Panel -->
+        <div class="absolute top-6 left-6 flex items-center gap-4 z-50">
+          <button id="close-details-btn" class="w-12 h-12 rounded-full premium-fab-glow backdrop-blur-md flex items-center justify-center text-white hover:bg-[#00ff9d] hover:text-[#061914] transition-all cursor-pointer shadow-lg z-50" aria-label="Close details panel">
+            <i data-lucide="arrow-left" class="w-5 h-5"></i>
+          </button>
+          <div>
+            <span class="text-xs font-mono text-emerald-light uppercase tracking-wider block">EXPLORING</span>
+            <span class="text-xs text-white opacity-60 flex items-center gap-1" id="detail-stops-count">0 stops</span>
+          </div>
+        </div>
+
+        <!-- Dynamic Landmark Corner Card Spotlight -->
+        <div id="landmark-box" class="landmark-overlay absolute bottom-6 left-6 right-6 lg:right-auto lg:max-w-md p-4 flex items-center gap-4 transition-all duration-500 transform translate-y-4 opacity-0 z-50">
+          <div class="w-16 h-16 rounded-xl overflow-hidden flex-shrink-0 border border-white/10">
+            <img id="landmark-photo" src="" alt="Landmark" class="w-full h-full object-cover">
+          </div>
+          <div>
+            <div class="text-[10px] text-[#00ff9d] font-mono uppercase tracking-wider mb-0.5" data-i18n="details_landmark_title">Landmark Sight</div>
+            <h4 id="landmark-title" class="text-sm font-bold text-white mb-1">Garni Gorge</h4>
+            <p id="landmark-desc" class="text-[11px] text-gray-300 leading-relaxed line-clamp-2">Majestic rock basalt structures.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right side: Route Timeline & Live Price Calculator -->
+      <div class="flex-grow p-6 sm:p-12 lg:p-16 flex flex-col justify-between max-w-4xl mx-auto lg:h-full lg:overflow-y-auto">
+        <div class="flex flex-col gap-8">
+          
+          <!-- Route Top Header -->
+          <div class="border-b border-white/5 pb-6">
+            <div class="flex items-center gap-3 mb-2">
+              <span class="px-3 py-1 rounded-full bg-emerald-light/10 border border-emerald-light/30 text-[10px] text-[#00ff9d] font-mono tracking-wider uppercase" data-i18n="details_route">ITINERARY DETAILS</span>
+              
+              <!-- Autoplay indicator flag -->
+              <div class="flex items-center gap-1.5 text-[9px] font-mono tracking-widest text-white/50 bg-white/5 px-2.5 py-1 rounded-full">
+                <span id="autoplay-indicator" class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span data-i18n="details_autoplay">AUTOPLAY</span>
+              </div>
+            </div>
+            
+            <h2 id="detail-title" class="text-3xl sm:text-5xl font-black tracking-tight text-white mb-4 leading-tight">Wings of Tatev</h2>
+            <p id="detail-desc" class="text-sm text-gray-300 leading-relaxed font-light">Detailed routing through ancient historical points.</p>
+          </div>
+
+          <!-- Dynamic 12-18 Timeline Route Stops list -->
+          <div class="relative pl-2">
+            <!-- Continuous line indicator behind dots -->
+            <div class="absolute left-[23px] top-6 bottom-6 w-[2px] bg-emerald-deep/40 rounded-full">
+              <!-- Animated progress fill bar -->
+              <div id="timeline-progress-fill" class="absolute top-0 left-0 w-full bg-[#00ff9d] transition-all duration-500 rounded-full" style="height: 0%;"></div>
+            </div>
+            
+            <div id="detail-stops-list" class="flex flex-col gap-3 max-h-[300px] overflow-y-auto pr-2">
+              <!-- Injected programmatically by script.js -->
+            </div>
+          </div>
+
+          <!-- Timeline Controls -->
+          <div class="flex items-center gap-4 bg-emerald-deep/10 p-3 rounded-2xl border border-white/5">
+            <button id="btn-stop-prev" class="btn-neon px-4 py-2 text-xs cursor-pointer select-none" data-i18n="details_prev">Previous</button>
+            <button id="btn-stop-play" class="flex-grow text-center text-xs font-mono font-bold tracking-widest text-emerald-light hover:text-white transition cursor-pointer select-none">
+              <i data-lucide="play" class="w-4 h-4 mx-auto"></i>
+            </button>
+            <button id="btn-stop-next" class="btn-neon px-4 py-2 text-xs cursor-pointer select-none" data-i18n="details_next">Next</button>
+          </div>
+
+          <!-- Live Price Calculator Component -->
+          <div class="p-6 bg-emerald-deep/20 rounded-3xl border border-white/5 shadow-inner flex flex-col gap-6">
+            <div>
+              <span class="text-xs font-mono font-bold text-emerald-light uppercase tracking-wider block" data-i18n="calc_title">Cost Calculator</span>
+              <span id="calc-tour-title" class="text-sm font-bold text-white mt-1 block">Tatev & Wings</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <!-- Date Picker -->
+              <div class="flex flex-col gap-2">
+                <label for="calc-date" class="text-xs text-gray-400 font-mono tracking-wider" data-i18n="calc_date">SELECT DATE</label>
+                <input type="date" id="calc-date" class="input-premium text-xs select-none">
+              </div>
+
+              <!-- People Input -->
+              <div class="flex flex-col gap-2">
+                <label for="calc-people" class="text-xs text-gray-400 font-mono tracking-wider" data-i18n="calc_people">NUMBER OF PEOPLE</label>
+                <input type="number" id="calc-people" min="1" max="50" value="1" class="input-premium text-xs font-mono font-bold">
+              </div>
+            </div>
+
+            <!-- Discount type tag message -->
+            <div id="calc-type-label" class="text-xs text-[#00ff9d] font-mono tracking-wide bg-[#00ff9d]/10 px-3 py-1.5 rounded-xl w-max">
+              Private Tour (1-3 guests)
+            </div>
+
+            <!-- Total Price Counters -->
+            <div class="flex items-center justify-between pt-4 border-t border-white/5">
+              <div>
+                <span class="text-xs text-[#00ff9d] font-mono block tracking-wider font-semibold opacity-90" data-i18n="calc_price_per_person">Price per person:</span>
+                <span id="calc-price-person" class="text-xl font-mono font-black text-white" data-val="0">0 ֏</span>
+              </div>
+              <div class="text-right">
+                <span class="text-xs text-[#00ff9d] font-mono block tracking-wider" data-i18n="calc_total">Total Cost:</span>
+                <span id="calc-total" class="text-2xl sm:text-3xl font-mono font-black text-[#00ff9d]" data-val="0">0 ֏</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- IMMERSIVE SOCIAL CTA BOOKING SYSTEM -->
+        <div class="mt-12 flex flex-col gap-4 border-t border-white/5 pt-8">
+          <div class="flex items-center gap-4 relative">
+            
+            <!-- Main CTA toggle -->
+            <button id="booking-toggle-btn" class="btn-neon w-full py-4 text-sm font-extrabold uppercase tracking-widest flex items-center justify-center gap-2 select-none cursor-pointer">
+              <span id="detail-price" class="font-mono text-base mr-2 border-r border-white/20 pr-4">85,000 ֏</span>
+              <span data-i18n="book_now">Book Now</span>
+              <i data-lucide="sparkles" class="w-4 h-4 text-[#00ff9d]"></i>
+            </button>
+
+            <!-- Socials expand tray (WhatsApp prefilled / Telegram links) -->
+            <div id="booking-socials-group" class="hidden absolute top-[-70px] left-0 right-0 justify-center gap-4 bg-[#061914] p-3 rounded-2xl border border-emerald-light/20 shadow-2xl transition-all duration-300 scale-95 opacity-0 z-50">
+              <a href="https://t.me/armenia_premium_tours" target="_blank" class="flex items-center gap-1.5 bg-[#229ED9]/20 hover:bg-[#229ED9] text-white px-4 py-2 rounded-xl text-xs font-bold font-display transition shadow-lg">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                <span data-i18n="book_telegram">Telegram</span>
+              </a>
+              <a id="book-wa-link" href="#" class="flex items-center gap-1.5 bg-[#25D366]/20 hover:bg-[#25D366] text-white px-4 py-2 rounded-xl text-xs font-bold font-display transition shadow-lg">
+                <i data-lucide="message-square" class="w-4 h-4"></i>
+                <span data-i18n="book_whatsapp">WhatsApp</span>
+              </a>
+              <a href="https://instagram.com/armenia_premium_tours" target="_blank" class="flex items-center gap-1.5 bg-gradient-to-tr from-[#f9ce34]/20 via-[#ee2a7b]/20 to-[#6228d7]/20 hover:from-[#f9ce34] hover:to-[#6228d7] text-white px-4 py-2 rounded-xl text-xs font-bold font-display transition shadow-lg">
+                <i data-lucide="instagram" class="w-4 h-4"></i>
+                <span data-i18n="book_instagram">Instagram</span>
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- --- FOOTER --- -->
+    <footer id="contacts" class="relative bg-emerald-velvet/80 border-t border-white/5 py-20 px-6 z-40">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 select-none">
+        <!-- Agency Info -->
+        <div class="flex flex-col gap-4">
+          <div class="font-display font-black tracking-widest text-white flex items-center gap-2">
+            <span class="text-[#00ff9d] text-lg font-bold">●</span>
+            ARMENIA TOURS
+          </div>
+          <p class="text-xs text-gray-400 leading-relaxed max-w-xs" data-i18n="footer_desc">
+            Luxury travel experiences in Armenia. We craft lifelong memories through safety and hospitality.
+          </p>
+          <div class="flex items-center gap-3 mt-2">
+            <a href="https://facebook.com" aria-label="Facebook" class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:text-[#00ff9d] hover:bg-white/10 transition">
+              <i data-lucide="facebook" class="w-4 h-4"></i>
+            </a>
+            <a href="https://instagram.com" aria-label="Instagram" class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:text-[#00ff9d] hover:bg-white/10 transition">
+              <i data-lucide="instagram" class="w-4 h-4"></i>
+            </a>
+            <a href="https://twitter.com" aria-label="Twitter/X" class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-gray-400 hover:text-[#00ff9d] hover:bg-white/10 transition">
+              <i data-lucide="twitter" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Links -->
+        <div class="flex flex-col gap-4">
+          <h4 class="text-sm font-bold font-display text-[#00ff9d] uppercase tracking-wider" data-i18n="footer_nav">Navigation</h4>
+          <ul class="flex flex-col gap-2.5 text-xs text-gray-400">
+            <li><a href="#tours-showcase" class="hover:text-white transition" data-i18n="nav_tours">Tours</a></li>
+            <li><a href="#why-armenia" class="hover:text-white transition" data-i18n="nav_about">About Us</a></li>
+            <li><a href="#team" class="hover:text-white transition" data-i18n="nav_team">Our Team</a></li>
+          </ul>
+        </div>
+
+        <!-- Contacts Info -->
+        <div class="flex flex-col gap-4 md:col-span-2">
+          <h4 class="text-sm font-bold font-display text-[#00ff9d] uppercase tracking-wider" data-i18n="footer_contacts">Contacts</h4>
+          <ul class="flex flex-col gap-3 text-xs text-gray-400">
+            <li class="flex items-center gap-2">
+              <i data-lucide="map-pin" class="w-4 h-4 text-emerald-light"></i>
+              <span data-i18n="footer_address">4/6 Amiryan St, Yerevan, Armenia</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="phone" class="w-4 h-4 text-emerald-light"></i>
+              <span class="font-mono">+374 (93) 000-000, +374 (10) 555-555</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="mail" class="w-4 h-4 text-emerald-light"></i>
+              <span class="font-mono">booking@armeniapremiumtours.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="max-w-7xl mx-auto border-t border-white/5 mt-16 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 select-none">
+        <p class="text-[10px] text-gray-500 font-mono tracking-wider" data-i18n="footer_rights">
+          © 2026 Premium Armenia Tours. All rights reserved.
+        </p>
+        <p class="text-[10px] text-gray-600 font-mono flex items-center gap-1">
+          Designed for Premium Luxury
+          <i data-lucide="heart" class="w-3 h-3 fill-red-900 stroke-none"></i>
+        </p>
+      </div>
+    </footer>
+
+    <!-- --- SVG GOOEY BLEND FILTER DEFINITION --- -->
+    <svg style="visibility: hidden; position: absolute;" width="0" height="0" xmlns="http://www.w3.org/2000/svg" version="1.1">
+      <defs>
+        <filter id="goo">
+          <!-- Blend blur values to create high visual tension -->
+          <feGaussianBlur in="SourceGraphic" stdDeviation="6" result="blur" />
+          <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 19 -9" result="goo" />
+          <feComposite in="SourceGraphic" in2="goo" operator="atop" />
+        </filter>
+      </defs>
+    </svg>
+
+    <!-- --- APP SCRIPTS BOOTSTRAPPING --- -->
+    <script src="/js/translations.js"></script>
+    <script src="/js/particles.js"></script>
+    <script src="/js/script.js"></script>
+  </body>
+</html>
